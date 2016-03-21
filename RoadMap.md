@@ -8,7 +8,7 @@
 ## 2016-03-21 Semaine du 21 mars 2016
 * ~~blobdetective: ajouter des arguments de ligne de commandes~~
 * ~~blobdetective: ajouter des options de configuration~~
-* blobdetective: pouvoir changer les options via OSC
+* ~~blobdetective: pouvoir changer les options via OSC~~ (à tester)
 * Pouvoir changer la couleur via OSC
 
 ## Plus tard
