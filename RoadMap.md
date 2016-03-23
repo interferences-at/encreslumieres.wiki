@@ -9,6 +9,9 @@
 * ~~blobdetective: ajouter des arguments de ligne de commandes~~
 * ~~blobdetective: ajouter des options de configuration~~
 * ~~blobdetective: pouvoir changer les options via OSC~~ (à tester)
+* ~~Fixed: blobdetective ne pouvait plus lire de la caméra. (c'est réglé)~~
+* ~~Fixed: blobdetective a maintenant un FPS plus grand!~~
+
 * Pouvoir changer la couleur via OSC
 
 ## Plus tard
