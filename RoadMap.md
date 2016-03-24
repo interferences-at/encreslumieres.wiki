@@ -12,10 +12,15 @@
 * ~~Fixed: blobdetective ne pouvait plus lire de la caméra. (c'est réglé)~~
 * ~~Fixed: blobdetective a maintenant un FPS plus grand!~~
 
+## 2016-04-05 - Démo du 5 avril
 * Pouvoir changer la couleur via OSC
+* Application pour tester le contrôle d'un trait via OSC
 
-## Plus tard
-* Application mobile pour changer de couleur
+## 2016-05-01 - Ateliers avec les jeunes: début mai
+* Avoir plusieurs traits en même temps
 * Pour choisir la brosse via OSC
+* Application mobile pour changer de couleur
+
+## 2016-06-17 - Show du 17 juin
 * La pression fait varier la taille de la brosse
 * L'orientation faire varier la forme de la brosse
