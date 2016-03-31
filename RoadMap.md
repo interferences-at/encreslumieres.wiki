@@ -25,12 +25,13 @@
 * Avoir plusieurs traits en même temps
 * Pour choisir la brosse via OSC
 * Application mobile pour changer de couleur
+* Adresse OSC pour RGB
 
 ## 2016-06-17 - Show du 17 juin
 * La pression fait varier la taille de la brosse (opacité?)
 * layers (12 max) - toutes les cannettes sur le même layer
-* Avoir un contrôle pour "scaler" le mouvement du performeur - zoomer la ou le curseur se trouve
-* Avoir un contrôle pour changer l'orientation que fait varier la forme de la brosse
+* Adresse OSC pour "scaler" le mouvement du performeur - zoomer la ou le curseur se trouve
+* Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
 
 ##Futur
 * L'orientation fait varier la forme de la brosse à l'aide de senseurs supplémentaire ou de 3 LEDS
