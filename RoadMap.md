@@ -14,11 +14,11 @@
 
 ## 2016-04-05 - Démo du 5 avril
 * ~~Application pour tester le contrôle d'un trait via OSC~~
+* ~~Scale camera resolution to Processing canvas size~~
 * Effacer le curseur
-* Pouvoir changer la couleur via OSC
 * fullscreen
-* Scale camera resolution to Processing canevas size
-
+* Pouvoir changer la couleur via OSC
+* blobdetective: fix int/float options parsing
 
 ## 2016-05-01 - Ateliers avec les jeunes: début mai
 * multicast
