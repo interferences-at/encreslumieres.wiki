@@ -17,6 +17,7 @@
 * Effacer le curseur
 * Pouvoir changer la couleur via OSC
 * fullscreen
+* Scale camera resolution to Processing canevas
 
 
 ## 2016-05-01 - Ateliers avec les jeunes: début mai
