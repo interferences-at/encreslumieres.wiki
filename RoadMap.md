@@ -27,6 +27,9 @@
 * Application mobile pour changer de couleur
 
 ## 2016-06-17 - Show du 17 juin
-* La pression fait varier la taille de la brosse
-* L'orientation faire varier la forme de la brosse
+* La pression fait varier la taille de la brosse (opacité?)
 * layers (12 max) - toutes les cannettes sur le même layer
+
+##Futur
+* L'orientation faire varier la forme de la brosse
+* Chaque utilisateur peut choisir le layer sur lequel il travail
