@@ -24,3 +24,4 @@
 ## 2016-06-17 - Show du 17 juin
 * La pression fait varier la taille de la brosse
 * L'orientation faire varier la forme de la brosse
+* layers (12 max) - toutes les cannettes sur le même layer
