@@ -16,6 +16,7 @@
 * ~~Application pour tester le contrôle d'un trait via OSC~~
 * Effacer le curseur
 * Pouvoir changer la couleur via OSC
+* fullscreen
 
 
 ## 2016-05-01 - Ateliers avec les jeunes: début mai
