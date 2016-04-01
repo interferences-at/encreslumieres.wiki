@@ -15,9 +15,9 @@
 ## 2016-04-05 - Démo du 5 avril
 * ~~Application pour tester le contrôle d'un trait via OSC~~
 * ~~Scale camera resolution to Processing canvas size~~
-* Effacer le curseur
-* fullscreen
-* Pouvoir changer la couleur via OSC
+* ~~Effacer le curseur~~
+* ~~fullscreen~~ (faire command-shift-R)
+* ~~Pouvoir changer la couleur via OSC~~
 * blobdetective: fix int/float options parsing
 
 ## 2016-05-01 - Ateliers avec les jeunes: début mai
