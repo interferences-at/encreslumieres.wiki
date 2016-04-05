@@ -7,7 +7,7 @@
 * ~~scale cursor according to brush weight~~
 * ~~arduino: resend repetitive values~~
 * ~~Use /brush/weight for the size of the brush~~
-* bug with strokes that are linked together (probably due to "noteoff" packet loss)
+* bug with strokes that are linked together (probably due to "noteoff" packet loss) See #1
 * blobdetective: fix int/float options parsing
 
 ## 2016-05-01 - Ateliers avec les jeunes: début mai
