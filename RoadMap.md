@@ -18,21 +18,30 @@
 * ~~Effacer le curseur~~
 * ~~fullscreen~~ (faire command-shift-R)
 * ~~Pouvoir changer la couleur via OSC~~
+* ~~scale cursor according to brush weight~~
+* ~~arduino: resend repetitive values~~
+* ~~Use /brush/weight for the size of the brush~~
 * blobdetective: fix int/float options parsing
 
 ## 2016-05-01 - Ateliers avec les jeunes: début mai
-* multicast
+* ~~multicast~~
+* ~~Adresse OSC pour RGB~~
 * Avoir plusieurs traits en même temps
 * Pour choisir la brosse via OSC
 * Application mobile pour changer de couleur
-* Adresse OSC pour RGB
 
 ## 2016-06-17 - Show du 17 juin
-* La pression fait varier la taille de la brosse (opacité?)
+* La pression, et la taille du blob font varier la taille de la brosse (et l'opacité)
 * layers (12 max) - toutes les cannettes sur le même layer
-* Adresse OSC pour "scaler" le mouvement du performeur - zoomer la ou le curseur se trouve
+* Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
 * Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
+* undo
+* redo
 
-##Futur
-* L'orientation fait varier la forme de la brosse à l'aide de senseurs supplémentaire ou de 3 LEDS
-* Chaque utilisateur peut choisir le layer sur lequel il travail
+## Futur
+* L'orientation fait varier la forme de la brosse à l'aide de capteurs supplémentaire ou de 3 LEDS
+* Chaque utilisateur peut choisir le layer sur lequel il travaille
+* Ecrire du GML
+* Lire du GML
+* coulisses
+* blobdetective: trajectory projection for blob tracking
