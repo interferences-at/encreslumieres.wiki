@@ -24,6 +24,8 @@
 * Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
 * undo
 * redo
+* erase
+* ligne droites lorsque une variable est activée (comme shift dans photoshop)
 
 ## Futur
 * L'orientation fait varier la forme de la brosse à l'aide de capteurs supplémentaire ou de 3 LEDS
