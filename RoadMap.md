@@ -1,12 +1,14 @@
 ## 2016-04-04 - Semaine du 4 avril 2016
+* ~~voir aussi ce qui a été fait pour la démo du 5~~
 * ~~blobdetective: fix boolean options parsing~~
+* ~~Clear canvas~~
+* Avoir plusieurs traits en même temps
 
 ## 2016-05-01 - Ateliers avec les jeunes: début mai
 * ~~multicast~~
 * ~~Adresse OSC pour RGB~~
-* bug with strokes that are linked together (probably due to "noteoff" packet loss) See bug #1
-* Avoir plusieurs traits en même temps
-* Pour choisir la brosse via OSC
+* Fix bug with strokes that are linked together (probably due to "noteoff" packet loss) See bug #1
+* Pouvoir choisir la brosse via OSC
 * Application mobile pour changer de couleur
 
 ## 2016-06-17 - Show du 17 juin
@@ -14,9 +16,8 @@
 * layers (12 max) - toutes les cannettes sur le même layer
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
 * Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
-* undo
-* redo
-* erase
+* undo/redo
+* erase? (ça veut dire quoi?)
 * ligne droites lorsque une variable est activée (comme shift dans photoshop)
 * Background subtraction!!
 
