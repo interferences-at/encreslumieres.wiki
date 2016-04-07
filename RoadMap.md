@@ -1,18 +1,10 @@
-## 2016-04-05 - Démo du 5 avril
-* ~~Application pour tester le contrôle d'un trait via OSC~~
-* ~~Scale camera resolution to Processing canvas size~~
-* ~~Effacer le curseur~~
-* ~~fullscreen~~ (faire command-shift-R)
-* ~~Pouvoir changer la couleur via OSC~~
-* ~~scale cursor according to brush weight~~
-* ~~arduino: resend repetitive values~~
-* ~~Use /brush/weight for the size of the brush~~
-* bug with strokes that are linked together (probably due to "noteoff" packet loss) See bug #1
-* blobdetective: fix int/float options parsing
+## 2016-04-04 - Semaine du 4 avril 2016
+* ~~blobdetective: fix boolean options parsing~~
 
 ## 2016-05-01 - Ateliers avec les jeunes: début mai
 * ~~multicast~~
 * ~~Adresse OSC pour RGB~~
+* bug with strokes that are linked together (probably due to "noteoff" packet loss) See bug #1
 * Avoir plusieurs traits en même temps
 * Pour choisir la brosse via OSC
 * Application mobile pour changer de couleur
