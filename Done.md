@@ -11,3 +11,14 @@
 * ~~blobdetective: pouvoir changer les options via OSC~~ (à tester)
 * ~~Fixed: blobdetective ne pouvait plus lire de la caméra. (c'est réglé)~~
 * ~~Fixed: blobdetective a maintenant un FPS plus grand!~~
+
+## 2016-04-05 - Démo du 5 avril
+* ~~Application pour tester le contrôle d'un trait via OSC~~
+* ~~Scale camera resolution to Processing canvas size~~
+* ~~Effacer le curseur~~
+* ~~fullscreen~~ (faire command-shift-R)
+* ~~Pouvoir changer la couleur via OSC~~
+* ~~scale cursor according to brush weight~~
+* ~~arduino: resend repetitive values~~
+* ~~Use /brush/weight for the size of the brush~~
+* ~~blobdetective: fix int/float options parsing~~
