@@ -30,3 +30,4 @@
 * blobdetective: trajectory projection for blob tracking
 * Correction de lentille
 * DIP switch 9 positions pour configurer l'adresse IP pour envoyer les messages / ou broadcast
+* DIP switch pour l'indentifiant de spray.
