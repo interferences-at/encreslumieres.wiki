@@ -2,7 +2,7 @@
 * ~~voir aussi ce qui a été fait pour la démo du 5~~
 * ~~blobdetective: fix boolean options parsing~~
 * ~~Clear canvas~~
-* Avoir plusieurs traits en même temps
+* ~~Avoir plusieurs traits en même temps~~
 
 ## 2016-05-01 - Ateliers avec les jeunes: début mai
 * ~~multicast~~
