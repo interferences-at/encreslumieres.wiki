@@ -12,7 +12,7 @@
 * Application mobile pour changer de couleur
 
 ## 2016-06-17 - Show du 17 juin
-* La pression, et la taille du blob font varier la taille de la brosse (et l'opacité)
+* La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
 * layers (12 max) - toutes les cannettes sur le même layer
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
 * Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
