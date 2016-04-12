@@ -17,7 +17,7 @@
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
 * Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
 * undo/redo
-* erase? (ça veut dire quoi?)
+* erase? (ça veut dire quoi?) - avoir une brosse invisible avec laquelle on peut effacer des traits.
 * ligne droites lorsque une variable est activée (comme shift dans photoshop)
 * Background subtraction!!
 
