@@ -11,12 +11,12 @@
 * Pouvoir choisir la brosse via OSC
 * Application mobile pour changer de couleur
 * layers (12 max) - toutes les cannettes sur le même layer
+* undo/redo
 
 ## 2016-06-17 - Show du 17 juin
 * La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
 * Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
-* undo/redo
 * erase? (ça veut dire quoi?) - avoir une brosse invisible avec laquelle on peut effacer des traits.
 * ligne droites lorsque une variable est activée (comme shift dans photoshop)
 * Background subtraction!!
