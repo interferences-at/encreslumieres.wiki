@@ -14,6 +14,7 @@
 
 ## 2016-06-05 - fin de semaine de création du 5 juin
 * Pouvoir choisir la brosse via OSC
+* Avoir un opacité de base pour les couleurs
 * La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
 * erase? (ça veut dire quoi?) - avoir une brosse invisible avec laquelle on peut effacer des traits.
@@ -21,6 +22,7 @@
 * Background subtraction!!
 
 ## Futur
+* fonction de masques / pochoirs
 * Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
 * L'orientation fait varier la forme de la brosse à l'aide de capteurs supplémentaire ou de 3 LEDS
 * Chaque utilisateur peut choisir le layer sur lequel il travaille
