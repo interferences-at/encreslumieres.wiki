@@ -24,15 +24,15 @@
 * Background subtraction!!
 
 ## Futur
+* Chaque utilisateur peut choisir le layer sur lequel il travaille
+* Correction de lentille
 * fonction de masques / pochoirs
 * Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
 * L'orientation fait varier la forme de la brosse à l'aide de capteurs supplémentaire ou de 3 LEDS
-* Chaque utilisateur peut choisir le layer sur lequel il travaille
 * Ecrire du GML
 * Lire du GML
 * coulisses
 * blobdetective: trajectory projection for blob tracking
-* Correction de lentille
 * DIP switch 9 positions pour configurer l'adresse IP pour envoyer les messages / ou broadcast
 * DIP switch pour l'indentifiant de spray.
 * Faire un PCB custom
