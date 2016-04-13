@@ -16,12 +16,12 @@
 * Pouvoir choisir la brosse via OSC
 * La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
-* Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
 * erase? (ça veut dire quoi?) - avoir une brosse invisible avec laquelle on peut effacer des traits.
 * ligne droites lorsque une variable est activée (comme shift dans photoshop)
 * Background subtraction!!
 
 ## Futur
+* Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
 * L'orientation fait varier la forme de la brosse à l'aide de capteurs supplémentaire ou de 3 LEDS
 * Chaque utilisateur peut choisir le layer sur lequel il travaille
 * Ecrire du GML
