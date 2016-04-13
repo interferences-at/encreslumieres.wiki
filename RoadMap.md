@@ -13,6 +13,8 @@
 * undo/redo
 
 ## 2016-06-05 - fin de semaine de création du 5 juin
+* trajectory recording
+* Vidéo recording
 * Pouvoir choisir la brosse via OSC
 * Avoir un opacité de base pour les couleurs
 * La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
