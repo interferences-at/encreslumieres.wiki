@@ -20,7 +20,7 @@
 * La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
 * erase? (ça veut dire quoi?) - avoir une brosse invisible avec laquelle on peut effacer des traits.
-* ligne droites lorsque une variable est activée (comme shift dans photoshop)
+* ligne droites lorsque une variable est activée (comme shift dans photoshop. Exemple de fonctionnement : on fait un point, on enfonce une touche, et lorsqu'on fait un autre point il se crée une ligne entre les deux. Un peu comme le bug qu'on a mes quand on veut!
 * Background subtraction!!
 
 ## Futur
