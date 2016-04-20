@@ -14,7 +14,7 @@
 
 ## 2016-06-05 - fin de semaine de création du 5 juin
 * Alex: trajectory recording (xy/force/size/color,undo/redo)
-* Vidéo recording
+* Vidéo recording (facultatif, car on peut le faire avec Syphon Recorder)
 * Pouvoir choisir la brosse via OSC
 * Pouvoir changer l'alpha des couleurs (et que ce soit relié à la pression/force de la canette) - alors que la taille c'est plutôt la distance.
 * La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
