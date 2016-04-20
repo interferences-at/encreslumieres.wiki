@@ -7,13 +7,13 @@
 ## 2016-05-01 - Ateliers avec les jeunes: début mai
 * ~~multicast~~
 * ~~Adresse OSC pour RGB~~
-* Fix bug with strokes that are linked together (probably due to "noteoff" packet loss) See bug #1
-* Application mobile pour changer de couleur
-* layers (12 max) - toutes les cannettes sur le même layer
-* undo/redo
+* Alex: Fix bug with strokes that are linked together (probably due to "noteoff" packet loss) See bug #1
+* Alex: undo/redo (obligatoire)
+* Alex: layers (12 max) - toutes les cannettes sur le même layer
+* Louis-Rob: Application mobile pour changer de couleur
 
 ## 2016-06-05 - fin de semaine de création du 5 juin
-* trajectory recording
+* Alex: trajectory recording (xy/force/size/color,undo/redo)
 * Vidéo recording
 * Pouvoir choisir la brosse via OSC
 * Avoir un opacité de base pour les couleurs
