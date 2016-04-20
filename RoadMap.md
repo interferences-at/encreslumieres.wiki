@@ -16,12 +16,12 @@
 * Alex: trajectory recording (xy/force/size/color,undo/redo)
 * Vidéo recording
 * Pouvoir choisir la brosse via OSC
-* Avoir un opacité de base pour les couleurs
+* Pouvoir changer l'alpha des couleurs (et que ce soit relié à la pression/force de la canette) - alors que la taille c'est plutôt la distance.
 * La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
-* erase? (ça veut dire quoi?) - avoir une brosse invisible avec laquelle on peut effacer des traits.
+* erase - avoir une brosse invisible avec laquelle on peut effacer des traits.
 * ligne droites lorsque une variable est activée (comme shift dans photoshop. Exemple de fonctionnement : on fait un point, on enfonce une touche, et lorsqu'on fait un autre point il se crée une ligne entre les deux. Un peu comme le bug qu'on a mais quand on veut!
-* Background subtraction!!
+* Blobdetective: Background subtraction!!
 
 ## Futur
 * Chaque utilisateur peut choisir le layer sur lequel il travaille
