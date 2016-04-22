@@ -8,7 +8,7 @@
 * ~~multicast~~
 * ~~Adresse OSC pour RGB~~
 * Alex: Fix bug with strokes that are linked together (probably due to "noteoff" packet loss) See bug #1
-* Alex: undo/redo (obligatoire)
+* Alex: undo/redo (obligatoire) - ctrl-z, shift-ctrl-z, command-z, shift-command-z, osc callback undo/redo
 * Alex: layers (12 max) - toutes les cannettes sur le même layer
 * Louis-Rob: Application mobile pour changer de couleur
 
