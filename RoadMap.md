@@ -8,7 +8,7 @@
 * ~~multicast~~
 * ~~Adresse OSC pour RGB~~
 * Alex: Fix bug with strokes that are linked together (probably due to "noteoff" packet loss) See bug #1
-* Alex: layers (12 max) - toutes les cannettes sur le même layer
+* Alex: layers (12 max) - toutes les cannettes sur le même layer. Est-ce possible que chaque utilisateur (canette) puisse choisir son layer de travail? Exemple : canette 1 sur layer 2, canette 2 et 3 sur layer 5, etc... ??
 * Louis-Rob: Application mobile pour changer de couleur
 
 ## 2016-06-05 - fin de semaine de création du 5 juin
