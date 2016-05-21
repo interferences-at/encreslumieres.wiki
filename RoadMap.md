@@ -20,6 +20,7 @@
 * La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
 * Blobdetective: Background subtraction!!
+* Améliorer l'allure du curseur pour qu'il soit mieux visible
 
 ## Futur (ou si on a le temps)
 * Alex: undo/redo (facultatif s'il n,y a plus de bug) Il doit y avoir un undo et un redo pour chacune des canettes. - ctrl-z, shift-ctrl-z, command-z, shift-command-z, osc callback undo/redo
