@@ -15,16 +15,16 @@
 * Alex: trajectory recording (xy/force/size/color,undo/redo)
 * Vidéo recording (facultatif, car on peut le faire avec Syphon Recorder)
 * Pouvoir choisir la brosse via OSC
-* Pouvoir changer l'alpha des couleurs (et que ce soit relié à la pression/force de la canette) - alors que la taille c'est plutôt la distance.
+* Pouvoir changer l'alpha des couleurs
+* erase - avoir une brosse invisible avec laquelle on peut effacer des traits.
 * La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
-* erase - avoir une brosse invisible avec laquelle on peut effacer des traits.
-* ligne droites lorsque une variable est activée (comme shift dans photoshop. Exemple de fonctionnement : on fait un point, on enfonce une touche, et lorsqu'on fait un autre point il se crée une ligne entre les deux. Un peu comme le bug qu'on a mais quand on veut!
 * Blobdetective: Background subtraction!!
-* Alex: undo/redo (facultatif s'il n,y a plus de bug) Il doit y avoir un undo et un redo pour chacune des canettes. - ctrl-z, shift-ctrl-z, command-z, shift-command-z, osc callback undo/redo
 
-## Futur
+## Futur (ou si on a le temps)
+* Alex: undo/redo (facultatif s'il n,y a plus de bug) Il doit y avoir un undo et un redo pour chacune des canettes. - ctrl-z, shift-ctrl-z, command-z, shift-command-z, osc callback undo/redo
 * Chaque utilisateur peut choisir le layer sur lequel il travaille
+* ligne droites lorsque une variable est activée (comme shift dans photoshop. Exemple de fonctionnement : on fait un point, on enfonce une touche, et lorsqu'on fait un autre point il se crée une ligne entre les deux. Un peu comme le bug qu'on a mais quand on veut!
 * Correction de lentille
 * fonction de masques / pochoirs
 * Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
