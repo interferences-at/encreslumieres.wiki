@@ -12,15 +12,16 @@
 * Louis-Rob: Application mobile pour changer de couleur
 
 ## 2016-06-05 - fin de semaine de création du 5 juin
-* Alex: trajectory recording (xy/force/size/color,undo/redo)
-* Vidéo recording (facultatif, car on peut le faire avec Syphon Recorder)
-* Pouvoir choisir la brosse via OSC
-* Pouvoir changer l'alpha des couleurs
-* erase - avoir une brosse invisible avec laquelle on peut effacer des traits.
+
 * La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
+* Pouvoir changer l'alpha des couleurs
+* Améliorer l'allure du curseur pour qu'il soit mieux visible
+* Pouvoir choisir la brosse via OSC
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
 * Blobdetective: Background subtraction!!
-* Améliorer l'allure du curseur pour qu'il soit mieux visible
+* Alex: trajectory recording (xy/force/size/color,undo/redo)
+* Vidéo recording (facultatif, car on peut le faire avec Syphon Recorder)
+* erase - avoir une brosse invisible avec laquelle on peut effacer des traits.
 
 ## Futur (ou si on a le temps)
 * Chaque utilisateur peut choisir le layer sur lequel il travaille
