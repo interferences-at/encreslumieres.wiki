@@ -23,9 +23,9 @@
 * Améliorer l'allure du curseur pour qu'il soit mieux visible
 
 ## Futur (ou si on a le temps)
-* Alex: undo/redo (facultatif s'il n,y a plus de bug) Il doit y avoir un undo et un redo pour chacune des canettes. - ctrl-z, shift-ctrl-z, command-z, shift-command-z, osc callback undo/redo
 * Chaque utilisateur peut choisir le layer sur lequel il travaille
 * ligne droites lorsque une variable est activée (comme shift dans photoshop. Exemple de fonctionnement : on fait un point, on enfonce une touche, et lorsqu'on fait un autre point il se crée une ligne entre les deux. Un peu comme le bug qu'on a mais quand on veut!
+* Alex: undo/redo (facultatif s'il n,y a plus de bug) Il doit y avoir un undo et un redo pour chacune des canettes. - ctrl-z, shift-ctrl-z, command-z, shift-command-z, osc callback undo/redo
 * Correction de lentille
 * fonction de masques / pochoirs
 * Adresse OSC contrôle pour changer l'orientation que fait varier la forme de la brosse
