@@ -21,7 +21,6 @@
 * Blobdetective: Background subtraction!!
 * Alex: trajectory recording (xy/force/size/color,undo/redo)
 * Vidéo recording (facultatif, car on peut le faire avec Syphon Recorder)
-* erase - avoir une brosse invisible avec laquelle on peut effacer des traits.
 
 ## Futur (ou si on a le temps)
 * Chaque utilisateur peut choisir le layer sur lequel il travaille
