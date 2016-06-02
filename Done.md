@@ -22,3 +22,14 @@
 * ~~arduino: resend repetitive values~~
 * ~~Use /brush/weight for the size of the brush~~
 * ~~blobdetective: fix int/float options parsing~~
+
+## 2016-04-04 - Semaine du 4 avril 2016
+* ~~voir aussi ce qui a été fait pour la démo du 5~~
+* ~~blobdetective: fix boolean options parsing~~
+* ~~Clear canvas~~
+* ~~Avoir plusieurs traits en même temps~~
+
+## 2016-05-01 - Ateliers avec les jeunes: début mai
+* ~~multicast~~
+* ~~Adresse OSC pour RGB~~
+* ~~Louis-Rob: Application mobile pour changer de couleur~~
