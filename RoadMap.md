@@ -1,13 +1,14 @@
 ## 2016-06-05 - fin de semaine de création du 5 juin
+* Améliorer l'allure du curseur pour qu'il soit mieux visible
+* clear canvas
+* undo/redo
+* Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
 * ~~Pouvoir choisir la brosse via OSC~~
 * ~~Alex: Fix bug with strokes that are linked together (probably due to "noteoff" packet loss) See bug #1~~
-* La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
-* Pouvoir changer l'alpha des couleurs
-* Améliorer l'allure du curseur pour qu'il soit mieux visible
-* Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
-* Blobdetective: Background subtraction!!
+* ~~Pouvoir changer l'alpha des couleurs~~
 * Alex: trajectory recording (xy/force/size/color,undo/redo)
-
+* La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
+* Blobdetective: Background subtraction!!
 
 ## Futur (ou si on a le temps)
 * Vidéo recording (facultatif, car on peut le faire avec Syphon Recorder)
