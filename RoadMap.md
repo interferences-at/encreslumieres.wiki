@@ -1,6 +1,6 @@
 ## 2016-06-05 - fin de semaine de création du 5 juin
-* Améliorer l'allure du curseur pour qu'il soit mieux visible
-* clear canvas
+* ~~Améliorer l'allure du curseur pour qu'il soit mieux visible~~
+* ~~clear canvas (per spraycan)~~
 * undo/redo
 * Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
 * ~~Pouvoir choisir la brosse via OSC~~
