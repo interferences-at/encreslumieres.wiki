@@ -3,3 +3,4 @@
 * TODO: add OSC callback for step size
 * MAYBE: fusionner tous les calques. Il n'y aura pas de undo. On ne pourra plus effacer par canette.
 * DONE: ~~Faut que le fond soit transparent dans ce qu'on envoie à Syphon.~~
+* MAYBE: be able to hide all cursors
