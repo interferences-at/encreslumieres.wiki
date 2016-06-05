@@ -6,13 +6,13 @@
 * TODO: step size default to 1?
 * NICETOHAVE: be able to hide all cursors
 * NICETOHAVE: asynchronous stack of osc messages instead of commands? (simpler)
+* ~~DONE: ligne droites lorsque une variable est activée (comme shift dans photoshop. Exemple de fonctionnement : on fait un point, on enfonce une touche, et lorsqu'on fait un autre point il se crée une ligne entre les deux. Un peu comme le bug qu'on a mais quand on veut!~~
+* ~~DONE: Chaque utilisateur peut choisir le layer sur lequel il travaille~~
 
 ## Futur (ou si on a le temps)
 * undo/redo
 * Alex: trajectory recording (xy/force/size/color,undo/redo)
 * Vidéo recording (facultatif, car on peut le faire avec Syphon Recorder)
-* Chaque utilisateur peut choisir le layer sur lequel il travaille
-* ligne droites lorsque une variable est activée (comme shift dans photoshop. Exemple de fonctionnement : on fait un point, on enfonce une touche, et lorsqu'on fait un autre point il se crée une ligne entre les deux. Un peu comme le bug qu'on a mais quand on veut!
 * Alex: undo/redo (facultatif s'il n,y a plus de bug) Il doit y avoir un undo et un redo pour chacune des canettes. - ctrl-z, shift-ctrl-z, command-z, shift-command-z, osc callback undo/redo
 * Correction de lentille
 * fonction de masques / pochoirs
