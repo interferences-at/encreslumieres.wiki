@@ -1,4 +1,4 @@
-* TODO: /set/layer ,ii - and order the rendering order of the spray cans with this. (10 layers)
+* TO_TEST: /set/layer ,ii - and order the rendering order of the spray cans with this. (10 layers)
 * TODO: step size default to 1?
 * NICETOHAVE: be able to hide all cursors
 * NICETOHAVE: asynchronous stack of osc messages instead of commands? (simpler)
