@@ -1,16 +1,18 @@
 ## 2016-06-05 - fin de semaine de création du 5 juin
 * ~~Améliorer l'allure du curseur pour qu'il soit mieux visible~~
 * ~~clear canvas (per spraycan)~~
-* undo/redo
-* Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve
+* ~~Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve~~
 * ~~Pouvoir choisir la brosse via OSC~~
 * ~~Alex: Fix bug with strokes that are linked together (probably due to "noteoff" packet loss) See bug #1~~
 * ~~Pouvoir changer l'alpha des couleurs~~
-* Alex: trajectory recording (xy/force/size/color,undo/redo)
-* La pression, et la taille du blob font varier la taille et l'opacité de la brosse.
+* ~~La pression, et la taille du blob font varier la taille et l'opacité de la brosse.~~
+
+## 2016-06-12 Expérimentations du 12-13-14 juin 2016
 * Blobdetective: Background subtraction!!
 
 ## Futur (ou si on a le temps)
+* undo/redo
+* Alex: trajectory recording (xy/force/size/color,undo/redo)
 * Vidéo recording (facultatif, car on peut le faire avec Syphon Recorder)
 * Chaque utilisateur peut choisir le layer sur lequel il travaille
 * ligne droites lorsque une variable est activée (comme shift dans photoshop. Exemple de fonctionnement : on fait un point, on enfonce une touche, et lorsqu'on fait un autre point il se crée une ligne entre les deux. Un peu comme le bug qu'on a mais quand on veut!
