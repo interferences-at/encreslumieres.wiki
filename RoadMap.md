@@ -1,17 +1,4 @@
-## 2016-06-05 - fin de semaine de création du 5 juin
-* ~~Améliorer l'allure du curseur pour qu'il soit mieux visible~~
-* ~~clear canvas (per spraycan)~~
-* ~~Adresse OSC pour "scaler" le mouvement du performeur - zoomer là ou le curseur se trouve~~
-* ~~Pouvoir choisir la brosse via OSC~~
-* ~~Alex: Fix bug with strokes that are linked together (probably due to "noteoff" packet loss) See bug #1~~
-* ~~Pouvoir changer l'alpha des couleurs~~
-* ~~La pression, et la taille du blob font varier la taille et l'opacité de la brosse.~~
-* ~~DONE: scaler la zone à éditer pour chaque canette~~
-* ~~DONE: add OSC callback for step size~~
-* ~~DONE: map force to alpha ratio (WIP)~~
-* ~~DONE: brosse qui efface~~
-* ~~DONE: Faut que le fond soit transparent dans ce qu'on envoie à Syphon.~~
-* ~~NOPE: fusionner tous les calques. Il n'y aura pas de undo. On ne pourra plus effacer par canette.~~
+
 
 ## 2016-06-12 Expérimentations du 12-13-14 juin 2016
 * Blobdetective: Background subtraction!!
